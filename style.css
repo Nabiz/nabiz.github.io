@@ -29,6 +29,51 @@ h2 {
   font-weight: bold;
 }
 
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 24px;
+}
+
+.project-tile {
+  min-width: 0;
+}
+
+.project-tile .card {
+  width: 100%;
+  height: 100%;
+  margin-top: 0;
+}
+
+.project-image {
+  height: 240px;
+  margin-bottom: 16px;
+}
+
+.project-image a {
+  display: block;
+  height: 100%;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.project-image--fachman img {
+  object-fit: cover;
+  object-position: center 13%;
+}
+
+@media (max-width: 767px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .btn {
   font-weight: bold;
 }
