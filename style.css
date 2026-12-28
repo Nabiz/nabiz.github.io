@@ -63,11 +63,6 @@ h2 {
   object-fit: contain;
 }
 
-.project-image--fachman img {
-  object-fit: cover;
-  object-position: center 13%;
-}
-
 @media (max-width: 767px) {
   .project-grid {
     grid-template-columns: 1fr;
